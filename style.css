@@ -1,0 +1,184 @@
+body{
+    background-color: whitesmoke;
+    display: grid;
+    margin: 0;
+    padding: 20px;
+    height: 100vh;
+    justify-content: center;
+    @font-face {
+        font-family: DM Sans;
+        src: url('https://fonts.google.com/specimen/DM+Sans');
+    }
+    font-family: 'DM Sans', sans-serif;
+    font-size: 24px;
+}
+
+h3{
+    font-weight: 500;
+}
+
+h2{
+    font-weight: 500;
+}
+
+p{
+    font-weight: 400;
+}
+
+.div-1{
+    display: flex;
+    gap: 30px;
+}
+
+.main-container{
+    grid-template-columns: repeat(4,1fr);
+    grid-auto-rows: minmax(150px,auto);
+    width: 100%;
+    gap: 20px;
+}
+
+.create-post{
+    background-color: hsl(31, 66%, 93%);
+    display: grid;
+    width: 200px;
+    height: 400px;
+    align-items: center;
+    justify-content: center;                                                                                      
+    border-radius: 10px;
+    padding: 10px;
+}
+
+#quicker{
+    color:  hsl(256, 67%, 59%);
+    margin-top: -120px;
+    font-style: oblique;
+}
+
+#post{
+    width: 200px;
+    margin-top: -50px;
+}
+
+.social-media{
+    background-color:  hsl(256, 67%, 59%);
+    color: white;
+    border-radius: 10px;
+    display: grid;
+    width: 530px;
+    height: 300px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;                                                                                      
+    border-radius: 10px;
+    padding: 10px
+}
+
+.schedule{
+    background-color:  hsl(254, 88%, 90%);
+    width:300px;
+    height: 590px;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.schedule p{
+    font-weight: 0;
+    font-size: 20px;
+}
+
+
+#TTP{
+    width: 280px;
+    height: 380px;
+    border-radius: 5px;
+    position: relative;
+    left: 41px;
+}
+
+.write{
+    background-color: hsl(39, 100%, 71%);
+    width: 200px;
+    height: 440px;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: -180px;
+    margin-left: -20px;
+    font-weight:900;
+}
+
+#AI{
+    width: 200px;
+    margin-top: -30px;
+}
+
+#socials{
+    width: 200px;
+}
+
+.platforms{
+    background-color:hsl(0, 0%, 100%);
+    width: 240px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.aud-grw{
+    background-color:hsl(0, 0%, 100%);
+    width: 240px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#audience{
+    width: 200px;
+}
+
+.online{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-left: 30px;
+    margin-top: -280px;
+}
+
+.div-2{
+    display: flex;
+    margin-left: 20px;
+}
+
+#consistent{
+    width: 200px;
+    margin-top: -20px;
+}
+
+.maintain{
+    background-color:  hsl(39, 100%, 71%);
+    height: 250px;
+    width: 240px;
+    padding: 10px;
+    border-radius: 10px;
+    margin-left: 30px;
+    margin-top: -280px;
+}
+
+#grw-flw{
+    height: 230px;
+    width: 230px;
+}
+
+.following{
+    display: flex;
+    padding: 20px;
+    background-color: hsl(256, 67%, 59%);
+    height: 220px;
+    width: 590px;
+    margin-left: -260px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.grow h1{
+    font-weight: 100;
+    color: white;
+}
+
