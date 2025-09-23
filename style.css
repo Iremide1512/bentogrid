@@ -195,49 +195,49 @@ p{
     }
 
     .create-post {
-        width: 100%;
+        width: 80%;
         height: auto;
         margin: 0;
     }
 
     .social-media{
-        width: 100%;
+        width: 80%;
         height: auto;
         margin: 0;
     }
 
     .schedule{
-        width: 100%;
+        width: 80%;
         height: auto;
         margin: 0;
     }
 
     .write {
-        width: 100%;
+        width: 80%;
         height: auto;
         margin: 0;
     }
 
     .platforms{
-        width: 100%;
+        width: 80%;
         height: auto;
         margin: 0;
     }
 
     .aud-grw {
-        width: 100%;
+        width: 80%;
         height: auto;
         margin: 0;
     }
 
     .maintain {
-        width: 100%;
+        width: 80%;
         height: auto;
         margin: 0;
     }
 
     .following {
-        width: 100%;
+        width: 80%;
         height: auto;
         margin: 0;
     }
@@ -261,26 +261,26 @@ p{
     }
 
     #TTP{
-        width: 100%;
+        width: 80%;
         height: auto;
         position: static;
     }
 
     #post{
-        width: 100%;
+        width: 80%;
         height: auto;
         position: static;
         margin-top: 10px;
     }
 
     #AI{
-         width: 100%;
+         width: 80%;
         height: auto;
         position: static;
     }
 
     #socials{
-         width: 100%;
+         width: 80%;
         height: auto;
         position: static;
     }
@@ -290,19 +290,19 @@ p{
     }
 
     #audience{
-         width: 100%;
+         width: 80%;
         height: auto;
         position: static;
     }
 
     #consistent{
-         width: 100%;
+         width: 80%;
         height: auto;
         position: static;
     }
 
     #grw-flw {
-        width: 100%;
+        width: 80%;
         height: auto;
         position: static;
     }
@@ -310,7 +310,7 @@ p{
     .following {
         flex-direction: column;
         height: auto;
-        width: 100%;
+        width: 80%;
     }
 
     .grow h1 {
@@ -355,32 +355,32 @@ p{
     }
 
     .create-post{
-        max-width: 100%;
+        max-width: 80%;
     }
 
     .social-media{
-        max-width: 100%;
+        max-width: 80%;
     }
 
     .schedule{
-        max-width: 100%;
+        max-width: 80%;
     }
 
     .write{
         margin-top: 20px;
-        max-width: 100%;
+        max-width: 80%;
     }
 
     .platforms{
-        max-width: 100%;
+        max-width: 80%;
     }
 
     .aud-grw{
-        max-width: 100%;
+        max-width: 80%;
     }
 
     .maintain {
-        max-width: 100%;  
+        max-width: 80%;  
     }
 
     .grow h1 {
