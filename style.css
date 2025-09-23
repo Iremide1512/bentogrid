@@ -1,3 +1,8 @@
+@font-face{
+    font-family: DM Sans;
+    src: url('https://fonts.google.com/specimen/DM+Sans');
+}
+
 body{
     background-color: whitesmoke;
     display: grid;
@@ -5,10 +10,6 @@ body{
     padding: 20px;
     height: 100vh;
     justify-content: center;
-    @font-face {
-        font-family: DM Sans;
-        src: url('https://fonts.google.com/specimen/DM+Sans');
-    }
     font-family: 'DM Sans', sans-serif;
     font-size: 24px;
 }
@@ -182,3 +183,208 @@ p{
     color: white;
 }
 
+@media (max-width: 768px) {
+    body {
+        font-size: 24px;
+        padding: 10px;
+    }
+
+    .main-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .create-post {
+        width: 100%;
+        height: auto;
+        margin: 0;
+    }
+
+    .social-media{
+        width: 100%;
+        height: auto;
+        margin: 0;
+    }
+
+    .schedule{
+        width: 100%;
+        height: auto;
+        margin: 0;
+    }
+
+    .write {
+        width: 100%;
+        height: auto;
+        margin: 0;
+    }
+
+    .platforms{
+        width: 100%;
+        height: auto;
+        margin: 0;
+    }
+
+    .aud-grw {
+        width: 100%;
+        height: auto;
+        margin: 0;
+    }
+
+    .maintain {
+        width: 100%;
+        height: auto;
+        margin: 0;
+    }
+
+    .following {
+        width: 100%;
+        height: auto;
+        margin: 0;
+    }
+
+    .div-1{
+        flex-direction: column; 
+        margin: 0;
+        gap: 15px
+    }
+
+    .div-2{
+        flex-direction: column; 
+        margin: 0;
+        gap: 15px
+    }
+
+    .online {
+        flex-direction: column; 
+        margin: 0;
+        gap: 15px;
+    }
+
+    #TTP{
+        width: 100%;
+        height: auto;
+        position: static;
+    }
+
+    #post{
+        width: 100%;
+        height: auto;
+        position: static;
+        margin-top: 10px;
+    }
+
+    #AI{
+         width: 100%;
+        height: auto;
+        position: static;
+    }
+
+    #socials{
+         width: 100%;
+        height: auto;
+        position: static;
+    }
+
+    #quicker{
+        margin-top: -20px;
+    }
+
+    #audience{
+         width: 100%;
+        height: auto;
+        position: static;
+    }
+
+    #consistent{
+         width: 100%;
+        height: auto;
+        position: static;
+    }
+
+    #grw-flw {
+        width: 100%;
+        height: auto;
+        position: static;
+    }
+
+    .following {
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+    }
+
+    .grow h1 {
+        font-size: 22px;
+    }
+}
+
+
+@media (max-width: 480px) {
+    body {
+        font-size: 24px; 
+        padding: 8px;
+    }
+
+    .main-container {
+        grid-template-columns: 1fr; 
+        gap: 10px;
+    }
+
+    .div-1{
+        flex-direction: column;
+        align-items: center;
+        margin: 0;
+    }
+
+    .div-2{
+        flex-direction: column;
+        align-items: center;
+        margin: 0;
+    }
+
+    .online{
+        flex-direction: column;
+        align-items: center;
+        margin: 0;
+    }
+
+    .following {
+        flex-direction: column;
+        align-items: center;
+        margin: 0;
+    }
+
+    .create-post{
+        max-width: 100%;
+    }
+
+    .social-media{
+        max-width: 100%;
+    }
+
+    .schedule{
+        max-width: 100%;
+    }
+
+    .write{
+        margin-top: 20px;
+        max-width: 100%;
+    }
+
+    .platforms{
+        max-width: 100%;
+    }
+
+    .aud-grw{
+        max-width: 100%;
+    }
+
+    .maintain {
+        max-width: 100%;  
+    }
+
+    .grow h1 {
+        font-size: 20px;
+        text-align: center;
+    }
+}
