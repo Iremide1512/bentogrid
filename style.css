@@ -186,7 +186,7 @@ p{
 @media (max-width: 768px) {
     body {
         font-size: 24px;
-        padding: 10px;
+        padding: 20px;
     }
 
     .main-container {
@@ -322,7 +322,7 @@ p{
 @media (max-width: 480px) {
     body {
         font-size: 24px; 
-        padding: 8px;
+        padding: 20px;
     }
 
     .main-container {
